@@ -2,7 +2,7 @@
   <source media="(max-width: 650px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-still-mobile.svg">
   <source media="(max-width: 650px)" srcset="./assets/profile-banner-mobile.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-still.svg">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Kwang-ho Lee">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Kwang-ho Lee — Mechanical Systems Integration Engineer">
 </picture>
 
 <p align="center">
