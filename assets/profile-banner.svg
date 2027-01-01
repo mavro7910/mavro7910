@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
-<title>Kwang-ho Lee • Mechanical Engineer</title>
+<title>Kwang-ho Lee</title>
 <style>
 @keyframes swell {
   0%,100% { transform:translateY(0) rotate(-.32deg) }
@@ -58,8 +58,6 @@
 <path class="deep" d="M766 290H1020" stroke="#956958" stroke-width="2" stroke-dasharray="48 64 12 56"/>
 </g>
 <g font-family="Segoe UI,Arial,sans-serif">
-<text x="60" y="92" fill="#ff9a51" font-size="21" font-weight="700" letter-spacing="3">MECHANICAL ENGINEER</text>
-<text x="56" y="178" fill="#f7fafc" font-size="75" font-weight="700" letter-spacing="-2">Kwang-ho Lee</text>
-<text x="60" y="226" fill="#e8e4e2" font-size="25">Shipbuilding · Machinery Outfitting</text>
-<path d="M60 268h58" stroke="#f37321" stroke-width="5"/>
+<text x="56" y="193" fill="#f7fafc" font-size="75" font-weight="700" letter-spacing="-2">Kwang-ho Lee</text>
+<path d="M60 228h58" stroke="#f37321" stroke-width="5"/>
 </g></svg>
