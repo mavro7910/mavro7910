@@ -1,61 +1,33 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 650px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-still-mobile.svg">
+  <source media="(max-width: 650px)" srcset="./assets/profile-banner-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-still.svg">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Kwang-ho Lee — Mechanical Engineer in Shipbuilding and Machinery Outfitting">
+</picture>
 
-![Kwang-ho Lee profile banner](./assets/profile-banner.svg)
-
-**Mechanical Engineer | Shipbuilding Design | Machinery Outfitting**
-
-<br>
-
-<a href="https://github.com/mavro7910">GitHub</a> |
-<a href="http://www.linkedin.com/in/kwang-ho-lee-95264b281">LinkedIn</a> |
-<a href="https://kwangho97.notion.site/Kwang-ho-Lee-2616130943f18018ab76f41ac07a80eb">Portfolio</a> |
-<a href="mailto:kwangho97@g.skku.edu">Email</a>
-
-</div>
-
----
-
-![Profile summary](./assets/profile-summary.svg)
-
-## Work
-
-- Engine-room machinery outfitting design for commercial vessels
-- Arrangement coordination with safety, accessibility, and maintainability in mind
-- Foundations, supports, access structures, insulation, and related outfitting elements
+<p align="center">
+  <a href="https://kwangho97.notion.site/portfolio"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/kwang-ho-lee-95264b281"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:kwangho97@g.skku.edu"><strong>Email</strong></a>
+</p>
 
 ## Experience
 
-**Hanwha Ocean**  
-Engineer, Machinery Outfitting Design Engineering Team  
-`2025.12 - Present`
+<picture>
+  <source media="(max-width: 650px)" srcset="./assets/career-mobile.svg">
+  <img src="./assets/career.svg" width="100%" alt="Hanwha Ocean · Machinery Outfitting Design Engineer (Dec 2025 – Present) / Robotics &amp; Intelligent Systems Lab · Undergraduate Researcher (Jun 2023 – Feb 2024) / Control Engineering Lab · Winter Research Intern (Dec 2022 – Feb 2023)">
+</picture>
 
-**Robotics & Intelligent Systems Lab**  
-Undergraduate Researcher  
-`2023.06 - 2024.02`
+## Education
 
-**Control Engineering Lab**  
-Winter Research Intern  
-`2022.12 - 2023.02`
-
-<details>
-<summary><strong>Academic research background</strong></summary>
-
-- SLAM and autonomous navigation research using ROS2 and Gazebo
-- Mobile manipulator dynamics
-- Digital twin systems and real-time virtual models
-- Python-based data structures and algorithms
-- Thermal-fluid design projects
-
-</details>
+<picture>
+  <source media="(max-width: 650px)" srcset="./assets/education-mobile.svg">
+  <img src="./assets/education.svg" width="100%" alt="Sungkyunkwan University · B.S. in Mechanical Engineering · Feb 2024">
+</picture>
 
 ## Tools
 
-`CAD` `Machinery Outfitting` `Arrangement Design` `Mechanical Design` `Python` `MATLAB`
-
-## Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mavro7910&theme=minimal&hide_border=true&area=true&color=287271&line=287271&point=0B1320" alt="GitHub activity graph">
-
-</div>
+<picture>
+  <source media="(max-width: 650px)" srcset="./assets/tools-mobile.svg">
+  <img src="./assets/tools.svg" width="100%" alt="CAD · Inventor, Fusion 360, UG NX, AVEVA Marine / Analysis · Ansys, Nastran, MATLAB / Programming · Python, C/C++, PyTorch / Robotics · ROS 2, Gazebo, Arduino / Collaboration · Git, Notion">
+</picture>

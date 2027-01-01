@@ -1,77 +1,65 @@
-<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Kwang-ho Lee profile banner</title>
-  <desc id="desc">A refined engineering themed banner for shipbuilding design and machinery outfitting.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0B1320"/>
-      <stop offset="0.52" stop-color="#102A38"/>
-      <stop offset="1" stop-color="#163A45"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="140" y1="305" x2="1060" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#45C4B0"/>
-      <stop offset="1" stop-color="#8FD6FF"/>
-    </linearGradient>
-    <linearGradient id="scan" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#8FD6FF" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#8FD6FF" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#8FD6FF" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="10" result="blur"/>
-      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.28 0 0 0 0 0.77 0 0 0 0 0.69 0 0 0 0.55 0"/>
-      <feBlend in="SourceGraphic" mode="screen"/>
-    </filter>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<title>Kwang-ho Lee • Mechanical Engineer</title>
+<style>
+@keyframes swell {
+  0%,100% { transform:translateY(0) rotate(-.32deg) }
+  50% { transform:translateY(3px) rotate(.32deg) }
+}
+@keyframes tide { to { stroke-dashoffset:180 } }
+@keyframes glide { to { transform:translateX(-54px) } }
+@keyframes light { 0%,65%,100% {opacity:.12} 80% {opacity:1} }
+@keyframes flight { to { transform:translate(-75px,14px) } }
 
-  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
-  <rect x="-260" y="0" width="260" height="360" fill="url(#scan)" opacity="0.55">
-    <animate attributeName="x" values="-260;1200" dur="9s" repeatCount="indefinite"/>
-  </rect>
-  <path d="M0 286C138 245 232 260 368 286C518 315 620 305 762 239C901 175 1010 146 1200 185V360H0V286Z" fill="#0D1D29" opacity="0.8"/>
-  <path d="M86 278C240 232 339 254 476 281C610 307 731 266 850 202C958 144 1055 130 1140 150" stroke="url(#accent)" stroke-width="3" opacity="0.75"/>
-  <path d="M86 278C240 232 339 254 476 281C610 307 731 266 850 202C958 144 1055 130 1140 150" stroke="#D8F7FF" stroke-width="5" stroke-linecap="round" stroke-dasharray="70 1050" stroke-dashoffset="0" opacity="0.55">
-    <animate attributeName="stroke-dashoffset" values="1120;0" dur="7s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.1;0.55;0.1" dur="7s" repeatCount="indefinite"/>
-  </path>
-  <path d="M82 302C246 256 347 278 482 303C615 328 746 287 869 226C973 174 1060 158 1142 174" stroke="#8FD6FF" stroke-width="1.2" opacity="0.36"/>
-
-  <g opacity="0.36">
-    <path d="M70 82H361M70 122H284M70 162H423" stroke="#CFEAF2" stroke-width="1"/>
-    <path d="M70 82L113 122L154 82L199 162L241 122L284 162L328 82L361 122" stroke="#45C4B0" stroke-width="2"/>
-    <circle cx="113" cy="122" r="4" fill="#45C4B0">
-      <animate attributeName="r" values="4;6;4" dur="3.6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="199" cy="162" r="4" fill="#45C4B0">
-      <animate attributeName="r" values="4;6;4" dur="3.6s" begin="0.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.6s" begin="0.8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="328" cy="82" r="4" fill="#45C4B0">
-      <animate attributeName="r" values="4;6;4" dur="3.6s" begin="1.6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.6s" begin="1.6s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-  <g transform="translate(872 70)" filter="url(#softGlow)" opacity="0.95">
-    <circle cx="92" cy="92" r="63" stroke="#8FD6FF" stroke-width="2"/>
-    <circle cx="92" cy="92" r="78" stroke="#45C4B0" stroke-width="1.4" opacity="0">
-      <animate attributeName="r" values="54;88;54" dur="5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.38;0" dur="5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="92" cy="92" r="18" fill="#45C4B0">
-      <animate attributeName="opacity" values="0.75;1;0.75" dur="3s" repeatCount="indefinite"/>
-    </circle>
-    <path d="M92 29V8M92 176V155M155 92H176M8 92H29M137 47L152 32M47 137L32 152M137 137L152 152M47 47L32 32" stroke="#8FD6FF" stroke-width="3" stroke-linecap="round"/>
-    <path d="M52 92H132M92 52V132" stroke="#0B1320" stroke-width="5" stroke-linecap="round"/>
-  </g>
-
-  <g opacity="0.22">
-    <rect x="732" y="245" width="270" height="44" rx="8" stroke="#CFEAF2"/>
-    <path d="M760 267H970M782 245V289M824 245V289M866 245V289M908 245V289M950 245V289" stroke="#CFEAF2"/>
-    <path d="M746 289L725 318H1018L997 289" stroke="#CFEAF2"/>
-  </g>
-
-  <text x="70" y="218" fill="#F7FBFC" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="0">Kwang-ho Lee</text>
-  <text x="72" y="263" fill="#B9D8E1" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="600" letter-spacing="0">Shipbuilding Design | Machinery Outfitting</text>
-  <text x="72" y="303" fill="#45C4B0" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="0">Commercial vessel engineering</text>
-</svg>
+  .ship { transform-origin:880px 250px; animation:swell 6s ease-in-out infinite }
+  .wake { animation:tide 4s linear infinite }
+  .deep { animation:tide 7s linear infinite }
+  .clouds { animation:glide 13s ease-in-out infinite alternate }
+  .signal { animation:light 3.6s ease-in-out infinite }
+  .birds { animation:flight 16s ease-in-out infinite alternate }
+</style>
+<defs>
+<clipPath id="waterline"><path d="M550 25h625v231H550Z"/></clipPath>
+<radialGradient id="lamp"><stop stop-color="#fff3c4"/><stop offset="1" stop-color="#ff915d" stop-opacity="0"/></radialGradient>
+<linearGradient id="sea"><stop stop-color="#171b23"/><stop offset="1" stop-color="#393139"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffb64e"/><stop offset="1" stop-color="#fa5800"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#efc5a0" stroke-opacity=".12" fill="none"/></pattern>
+<pattern id="ribs" width="5" height="20" patternUnits="userSpaceOnUse"><path d="M1 0V20" stroke="#382921" opacity=".34" stroke-width="2"/></pattern>
+</defs>
+<rect width="1200" height="340" rx="18" fill="url(#sea)"/>
+<rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+<circle cx="965" cy="141" r="108" fill="url(#sun)"/>
+<g fill="none" stroke="#ffb66b" opacity=".53">
+<circle cx="965" cy="141" r="124" stroke-dasharray="3 7"/></g>
+<g class="birds" fill="none" stroke="#ffefdd" stroke-width="2.5" stroke-linecap="round">
+<path d="M823 65q8-1 13 6 4-8 12-9m-53 19q6-1 10 4 3-6 9-7"/>
+</g>
+<path class="clouds" d="M809 114h98m-70 8h43m161-31h90m-61 8h32" stroke="#ffe2b3" stroke-width="3"/>
+<g clip-path="url(#waterline)"><g class="ship">
+<circle class="signal" cx="717" cy="60" r="13" fill="url(#lamp)"/>
+<circle cx="717" cy="60" r="3" fill="#ffb579"/>
+<g stroke="#fff4e5" fill="#faf0e5" stroke-width="2">
+<path d="M693 207V117h48v90Z"/><path d="M686 117l-5-14h70l-4 14Z" fill="#272936"/>
+<path d="M717 103V60m-13 16h26m-22 11h18m-32 16V84m43 19V80m339 121v-53m-8 14h16"/>
+<path d="M651 210v-62h27v62" fill="#ff7e23"/><path d="M650 147h29" stroke="#21232c" stroke-width="9"/>
+</g>
+<rect x="687" y="106" width="3" height="8" fill="#ffedce"/><rect x="696" y="106" width="3" height="8" fill="#ffedce"/><rect x="705" y="106" width="3" height="8" fill="#ffedce"/><rect x="714" y="106" width="3" height="8" fill="#ffedce"/><rect x="723" y="106" width="3" height="8" fill="#ffedce"/><rect x="732" y="106" width="3" height="8" fill="#ffedce"/><rect x="741" y="106" width="3" height="8" fill="#ffedce"/>
+<path d="M697 126h41" stroke="#46383b" stroke-dasharray="6 4" stroke-width="5"/><path d="M697 139h41" stroke="#46383b" stroke-dasharray="6 4" stroke-width="5"/><path d="M697 152h41" stroke="#46383b" stroke-dasharray="6 4" stroke-width="5"/><path d="M697 165h41" stroke="#46383b" stroke-dasharray="6 4" stroke-width="5"/>
+<g transform="translate(755 183)"><rect width="49" height="17" fill="#f37321"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(755 164)"><rect width="49" height="17" fill="#ffca82"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(755 145)"><rect width="49" height="17" fill="#e2e4e7"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(806 183)"><rect width="49" height="17" fill="#b94c12"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(806 164)"><rect width="49" height="17" fill="#f37321"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(806 145)"><rect width="49" height="17" fill="#ffca82"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(806 126)"><rect width="49" height="17" fill="#e2e4e7"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(857 183)"><rect width="49" height="17" fill="#ff904b"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(857 164)"><rect width="49" height="17" fill="#b94c12"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(857 145)"><rect width="49" height="17" fill="#f37321"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(857 126)"><rect width="49" height="17" fill="#ffca82"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(908 183)"><rect width="49" height="17" fill="#e2e4e7"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(908 164)"><rect width="49" height="17" fill="#ff904b"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(908 145)"><rect width="49" height="17" fill="#b94c12"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(959 183)"><rect width="49" height="17" fill="#ffca82"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(959 164)"><rect width="49" height="17" fill="#e2e4e7"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(959 145)"><rect width="49" height="17" fill="#ff904b"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(1010 183)"><rect width="49" height="17" fill="#f37321"/><rect width="49" height="17" fill="url(#ribs)"/></g><g transform="translate(1010 164)"><rect width="49" height="17" fill="#ffca82"/><rect width="49" height="17" fill="url(#ribs)"/></g>
+<path d="M620 194h65l9 8h343l19-17h88q-19 22-25 48l-21 21H665l-27-19Z" fill="#181d28" stroke="#ffe7ce" stroke-width="2"/>
+<path d="M643 237h469l-16 16H666Z" fill="#f37321"/>
+<path d="M636 215h400l58-16h32" fill="none" stroke="#ff943d" stroke-width="2"/>
+<circle cx="1102" cy="211" r="4" fill="#ffca82"/>
+</g></g>
+<g fill="none" stroke-linecap="round">
+<path d="M582 256H1154" stroke="#ffc079" stroke-width="2"/>
+<path class="wake" d="M578 256H1150" stroke="#ffebd5" stroke-width="3" stroke-dasharray="56 18 12 12 49 33"/>
+<path class="deep" d="M610 266H1135" stroke="#ffa45e" stroke-width="3" stroke-dasharray="28 20 76 56"/>
+<path class="wake" d="M661 278H1090" stroke="#ce8050" stroke-width="2" stroke-dasharray="14 44 38 84"/>
+<path class="deep" d="M766 290H1020" stroke="#956958" stroke-width="2" stroke-dasharray="48 64 12 56"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="60" y="92" fill="#ff9a51" font-size="21" font-weight="700" letter-spacing="3">MECHANICAL ENGINEER</text>
+<text x="56" y="178" fill="#f7fafc" font-size="75" font-weight="700" letter-spacing="-2">Kwang-ho Lee</text>
+<text x="60" y="226" fill="#e8e4e2" font-size="25">Shipbuilding · Machinery Outfitting</text>
+<path d="M60 268h58" stroke="#f37321" stroke-width="5"/>
+</g></svg>
